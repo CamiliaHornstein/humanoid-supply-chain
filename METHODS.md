@@ -1,6 +1,6 @@
 # Methods
 
-**Status: draft, waiting for Camilia's approval. The rules are frozen on the day they are merged into `main`.**
+**Status: approved by Camilia and frozen on 27 December 2026, before any price data was downloaded.**
 
 This part covers how events are chosen and dated. It is written before anyone downloads a price,
 so the events can't be picked because the stocks moved. The rest of the method (market model,
