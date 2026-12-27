@@ -1,0 +1,21 @@
+# Files Git must never track. This is the first commit on purpose:
+# once a secret is committed, deleting the file later does not remove it from history.
+
+# Secrets (API keys)
+.env
+.streamlit/secrets.toml
+
+# Raw Yahoo prices: we don't republish them; anyone can download them again
+data/prices/
+
+# The virtual environment: large, and rebuilt from requirements.txt
+.venv/
+
+# Files Python and pytest generate automatically
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# macOS and editor clutter
+.DS_Store
+.vscode/
