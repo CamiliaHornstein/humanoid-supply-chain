@@ -1,0 +1,8 @@
+# Exact versions, so every computer (yours, a stranger's, Streamlit's) runs the same code.
+# Install with: python -m pip install -r requirements.txt
+pandas==3.1.2        # tables, like R data frames
+statsmodels==0.15.0  # regression, like lm() in R
+plotly==7.3.0        # interactive charts
+streamlit==1.69.0    # turns Python scripts into a web app
+yfinance==1.9.0      # daily prices from Yahoo Finance
+pytest==9.2.0        # runs our tests
